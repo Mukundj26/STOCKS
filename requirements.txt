@@ -3,3 +3,6 @@ feedparser
 sqlite-utils
 python-dotenv
 openai
+streamlit
+pandas
+altair
